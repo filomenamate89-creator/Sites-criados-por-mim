@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>bica. Café de especialidade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="topo">
+      <a href="#" class="logo">Café da Monica.</a>
+      <button id="abrir-lingua" class="btn-lingua" aria-expanded="false" aria-controls="sidebar" data-i18n="lang_btn"></button>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <p class="rotulo" data-i18n="hero_label"></p>
+        <h1 class="titulo-grande">
+          <span data-i18n="hero_t1"></span>
+          <em data-i18n="hero_t2"></em>
+        </h1>
+        <p class="texto" data-i18n="hero_p"></p>
+        <a href="#contacto" class="botao"><span data-i18n="cta1"></span><span aria-hidden="true">↗</span></a>
+
+        <!-- Para colocar a imagem: adiciona style="background-image:url('LINK')" nesta div -->
+        <div class="img img-hero" role="img" aria-label="Café com croissant" style="background-image:url(cafe.jpg)">
+          <span class="selo" data-i18n="badge"></span>
+        </div>
+        <p class="legenda" data-i18n="caption"></p>
+      </section>
+
+      <div class="faixa"><p data-i18n="ribbon"></p></div>
+
+      <!-- 01 -->
+      <section class="bloco">
+        <p class="rotulo" data-i18n="s1_label"></p>
+        <h2 class="titulo" data-i18n="s1_title"></h2>
+        <p class="texto" data-i18n="s1_text"></p>
+      </section>
+
+      <!-- 02 -->
+      <section class="bloco">
+        <p class="rotulo" data-i18n="s2_label"></p>
+        <h2 class="titulo" data-i18n="s2_title"></h2>
+
+        <!-- Imagem do latte -->
+        <div class="img img-latte" role="img" aria-label="Latte gelado" style="background-image:url(latte.png)"></div>
+
+        <div class="item-linha">
+          <h3 class="item-nome" data-i18n="latte"></h3>
+          <span class="preco">3,20 €</span>
+        </div>
+        <p class="texto-pequeno" data-i18n="latte_d"></p>
+
+        <hr class="linha">
+
+        <div class="item-cartao">
+          <!-- Imagem do croissant -->
+          <div class="img img-croissant" role="img" aria-label="Croissant de manteiga" style="background-image:url(croissant.jpg)"></div>
+          <div>
+            <h3 class="item-nome" data-i18n="croissant"></h3>
+            <p class="texto-pequeno" data-i18n="croissant_d"></p>
+            <span class="preco">2,50 €</span>
+          </div>
+        </div>
+
+        <a href="#" class="link-ementa"><span data-i18n="menu_link"></span> <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <!-- 03 -->
+      <section class="espaco">
+        <!-- Imagem do espaço (fundo) -->
+        <div class="img img-espaco" role="img" aria-label="Interior do café" style="background-image:url(espaco.jpg)"></div>
+        <p class="pilula" data-i18n="s3_label"></p>
+        <div class="espaco-texto">
+          <h2 class="titulo claro" data-i18n="s3_title"></h2>
+          <p class="texto claro" data-i18n="s3_text"></p>
+        </div>
+      </section>
+
+      <!-- 04 -->
+      <section class="contacto" id="contacto">
+        <p class="rotulo escuro" data-i18n="s4_label"></p>
+        <h2 class="titulo" data-i18n="s4_title"></h2>
+        <p class="texto" data-i18n="s4_text"></p>
+        <a href="mailto:ola@bica.example" class="botao"><span data-i18n="cta2"></span><span aria-hidden="true">↗</span></a>
+        <a href="mailto:ola@bica.example" class="email">ola@bica.example</a>
+
+        <div class="info">
+          <div>
+            <p class="rotulo escuro" data-i18n="find"></p>
+            <p class="texto-pequeno" data-i18n="address"></p>
+          </div>
+          <div>
+            <p class="rotulo escuro" data-i18n="open"></p>
+            <p class="texto-pequeno" data-i18n="hours"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="rodape-linha">
+        <span class="logo claro">Café da Monica.</span>
+        <a href="#" class="insta">Instagram ↗</a>
+      </div>
+      <p class="texto-pequeno claro" data-i18n="foot_tag"></p>
+      <p class="nota" data-i18n="foot_note"></p>
+    </footer>
+  </div>
+
+  <!-- SIDEBAR DE LÍNGUAS -->
+  <div id="fundo" class="fundo" hidden></div>
+  <aside id="sidebar" class="sidebar" aria-hidden="true" aria-labelledby="titulo-lingua">
+    <div class="sidebar-topo">
+      <h2 id="titulo-lingua" data-i18n="lang_title"></h2>
+      <button id="fechar-lingua" class="fechar" data-i18n-aria="close">✕</button>
+    </div>
+    <ul id="lista-linguas" class="lista-linguas"></ul>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
