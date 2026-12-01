@@ -28,8 +28,8 @@ const textos = {
     s4_label: "04 / Há sempre lugar para mais um", s4_title: "Vamos marcar\num café?",
     s4_text: "Uma mesa para dois ou a casa toda?\nFala connosco. Adoramos boas conversas.",
     cta2: "Fala connosco",
-    find: "Encontra-nos", address: "Rua da Aurora, 24\nLisboa, Portugal",
-    open: "De portas abertas", hours: "Seg–Sex  08h–19h\nSáb–Dom  09h–18h",
+    find: "Encontra-nos", address: "4637+HQJ, Luanda, Angola",
+    open: "De portas abertas", hours: "Seg–Sex 06h-03h\nSáb–Dom  06h-00 e 06h-03h",
     foot_tag: "Bom café. Sem pressa.",
     foot_note: "Conceito de marca · contactos e morada ilustrativos"
   },
@@ -52,8 +52,8 @@ const textos = {
     s4_label: "04 / There's always room for one more", s4_title: "Shall we\nmeet for coffee?",
     s4_text: "A table for two or the whole place?\nTalk to us. We love good conversations.",
     cta2: "Talk to us",
-    find: "Find us", address: "Rua da Aurora, 24\nLisbon, Portugal",
-    open: "Opening hours", hours: "Mon–Fri  8am–7pm\nSat–Sun  9am–6pm",
+    find: "Find us", address: "4637+HQJ, Luanda, Angola",
+    open: "Opening hours", hours: "Seg–Sex 06h-03h\nSáb–Dom  06h-00 e 06h-03h",
     foot_tag: "Good coffee. No rush.",
     foot_note: "Brand concept · contacts and address are illustrative"
   },
@@ -76,8 +76,8 @@ const textos = {
     s4_label: "04 / Il y a toujours une place de plus", s4_title: "On se donne\nrendez-vous ?",
     s4_text: "Une table pour deux ou toute la maison ?\nParle-nous. On adore les bonnes conversations.",
     cta2: "Parle-nous",
-    find: "Retrouve-nous", address: "Rua da Aurora, 24\nLisbonne, Portugal",
-    open: "Horaires", hours: "Lun–Ven  8h–19h\nSam–Dim  9h–18h",
+    find: "Retrouve-nous", address: "4637+HQJ, Luanda, Angola",
+    open: "Horaires", hours: "Seg–Sex 06h-03h\nSáb–Dom  06h-00 e 06h-03h",
     foot_tag: "Bon café. Sans se presser.",
     foot_note: "Concept de marque · coordonnées et adresse fictives"
   }
