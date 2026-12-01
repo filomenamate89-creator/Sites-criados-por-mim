@@ -11,7 +11,7 @@ const nomes = {
 const textos = {
   pt: {
     lang_btn: "Tradução", lang_title: "Línguas", close: "Fechar",
-    hero_label: "Café de especialidade · Lisboa",
+    hero_label: "Café de especialidade · Angola",
     hero_t1: "A vida pede", hero_t2: "uma pausa.",
     hero_p: "Café de verdade. Conversas sem pressa.\nO teu lugar favorito, a cada chávena.",
     cta1: "Vem tomar um café", badge: "feito com alma.",
