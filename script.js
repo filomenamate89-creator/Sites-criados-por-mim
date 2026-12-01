@@ -35,7 +35,7 @@ const textos = {
   },
   en: {
     lang_btn: "Languages", lang_title: "Languages", close: "Close",
-    hero_label: "Specialty coffee · Lisbon",
+    hero_label: "Specialty coffee · Angola",
     hero_t1: "Life asks for", hero_t2: "a pause.",
     hero_p: "Real coffee. Unhurried conversations.\nYour favourite spot, one cup at a time.",
     cta1: "Come for a coffee", badge: "made with soul.",
@@ -59,7 +59,7 @@ const textos = {
   },
   fr: {
     lang_btn: "Langues", lang_title: "Langues", close: "Fermer",
-    hero_label: "Café de spécialité · Lisbonne",
+    hero_label: "Café de spécialité · Aogola",
     hero_t1: "La vie réclame", hero_t2: "une pause.",
     hero_p: "Du vrai café. Des conversations sans hâte.\nTon endroit préféré, tasse après tasse.",
     cta1: "Viens prendre un café", badge: "fait avec âme.",
